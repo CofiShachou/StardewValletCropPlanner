@@ -1,0 +1,224 @@
+@font-face{
+    font-family:"Stardew";
+    src:url("/fonts/Stardew_Valley.ttf");
+}
+* {
+    padding: 0px;
+    margin: 0px;
+    border: 0px;
+    outline: 0px;
+    list-style-type: none;
+    text-decoration: none;
+    color: black;
+    transition-duration: 0.5s;
+    
+}
+@supports (appearance: base-select) {
+    select, ::picker(select) {
+      appearance: base-select;
+    }
+}
+
+body {
+    /* background-color: var(--background); */
+    background-image: url("/images/background.png");
+    --primary:rgb(231, 122, 57);
+    --secondary:rgb(244, 207, 127);
+    --acent:rgb(221, 160, 89);
+    --background:rgb(255, 200, 121);
+    --backgroundTrans:rgba(255, 200, 121,0.8);
+    --brown:rgb(107, 55, 16);
+    overflow-x: hidden;
+    font-family: Stardew;
+
+}
+
+/*todo ////////////    PARTIALS   ////////////////*/
+
+/** ////// HEADER  ////// */
+#header{
+    display: flex;
+    justify-content: center;
+    gap:5%;
+    background-color: var(--brown);
+    border-bottom: 5px solid var(--primary);
+}
+#header>li{
+    padding: 1%;
+
+}
+#header>li:hover{
+    background-color: var(--background);
+}
+#header>li:hover a{
+    color: var(--brown);
+    text-decoration: underline;
+}
+#header a{
+    color: var(--secondary);
+    font-size: 2rem;
+}
+/** ////////////////////////// */
+/** ///////// FOOTER  /////////// */
+footer{
+    background-color: var(--brown);
+    display: flex;
+    padding: 2%;
+}
+footer *{
+    color: var(--secondary);
+    font-size: 2rem;
+}
+#footer{
+    display: flex;
+    flex-direction: column;
+    gap: 2%;
+}
+footer a:hover{
+    text-decoration: underline;
+}
+#links{
+    display: flex;
+    flex-direction: column;
+}
+/** /////////////////////////////// */
+
+/*todo /////////////////////////////////////////////// */
+
+
+/*todo //////////////   REGISTER  ////////////////// */
+#register{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#register *{
+    font-size: 2rem;
+}
+/*todo ////////////////////////////////////////////////// */
+
+
+/*todo /////////////////   PLANNER   /////////////// */
+#hero{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+}
+#seasons{
+    display: flex;
+    justify-content:space-evenly;
+    width: 100%;
+    /* background-color: red; */
+}
+#seasons>div{
+    background-color: var(--secondary);
+    font-size: 2rem;
+}
+#seasons>div:hover{
+    cursor: pointer;
+}
+
+#planner{
+    /* background-color: var(--background); */
+    /* background-color: red; */
+    background-image: url("/images/spring.jpg");
+    background-size:cover;
+    border:3px solid var(--primary);
+    display: grid;
+    /* padding: 0rem 5rem; */
+    /* justify-content: center; */
+    grid-template-columns: repeat(7,12vw);
+    grid-template-rows: 7vh repeat(4,19vh);
+    
+}
+#planner>div{
+    background-color: var(--backgroundTrans);
+    border:2px solid var(--brown);
+    padding: 0.5rem;
+    transition-duration: 0.1s;
+}
+#planner>div:hover{
+    cursor: pointer;
+}
+#planner>div:active{
+    background-color: var(--brown);
+}
+#planner>div:active p{
+    color: var(--acent);
+}
+#planner>.dayName{
+    display: flex;
+    justify-content: center;
+}
+#planner>.row1{
+    border-top:none;
+}
+#planner>.row4{
+    border-bottom:none;
+}
+#planner>.col1{
+    border-left:none;
+}
+#planner>.col7{
+    border-right:none;
+}
+#planner>div>p{
+    color: var(--brown);
+    font-size: 3rem;
+}
+
+
+/*todo ///////////////////////////////////////////// */
+
+
+
+/*todo ////////////////////   PLANT CROPS   ////////////////// */
+#plantWrap{
+    background-color: rgba(0,0,0,0.5);
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    width: 100vw;
+    height: 100vh;
+
+    display: none;
+    /* display: flex; */
+    justify-content: center;
+    align-items: center;
+}
+
+#plantHero{
+    background-color: red;
+    display: flex;
+    flex-direction: column;
+    transition-duration: 0.5s;
+    /* height: 700px; */
+    /* transform: translateY(250px); */
+}
+#plantHero>form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+select{
+    padding: 0.5rem;
+    width: 15rem;
+    height: 2rem;
+}
+selectedcontent{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.2rem;
+}
+select,option{
+    background-color: var(--secondary);
+}
+
+.fertilizerImage, .cropImage{
+    width: 25px;
+    height: 25px;
+}
+
+/*todo ///////////////////////////////////////////// */
