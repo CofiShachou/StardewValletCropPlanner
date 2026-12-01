@@ -10,6 +10,8 @@ use App\Http\Controllers\RePlantCropsController;
 
 // Route::get('/', function () {return view('index');});
 Route::get('/', [RePlantCropsController::class,"index"]);
+Route::get('/getRePlantCrops', [RePlantCropsController::class,"getRePlantCrops"]);
+Route::post('/getCropsForDay', [RePlantCropsController::class,"getCropsForDay"]);
 
 Route::get("/register",function(){
     return view("register");

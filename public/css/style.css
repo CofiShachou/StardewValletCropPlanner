@@ -220,5 +220,27 @@ select,option{
     width: 25px;
     height: 25px;
 }
+.plantedCrops{
+    display: grid;
+    grid-template-columns: repeat(5,15%);
+    grid-template-rows: repeat(2,50%);
+    gap: 1rem;
+}
+.miniPlantedCrop{
+    width: 90%;
+    /* height: 80%; */
+}
 
+#plantsOnDay{
+    display: flex;
+    flex-direction: column;
+}
+#plantsOnDay>div>img{
+    width: 50px;
+    height: 50px;
+}
+.plantedRow{
+    display: flex;
+    align-items: center;
+}
 /*todo ///////////////////////////////////////////// */
